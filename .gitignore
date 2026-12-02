@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+# Generated data (reproducible from the configs; large)
+data_project3/
