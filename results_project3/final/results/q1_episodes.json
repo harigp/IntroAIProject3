@@ -1,0 +1,198 @@
+{
+  "n_pairs": 1500,
+  "summary": {
+    "baseline_b": {
+      "success_rate": 1.0,
+      "capped": 0,
+      "total_moves": {
+        "mean": 574.8966666666666,
+        "std": 389.6015403319674,
+        "min": 1.0,
+        "p5": 95.95,
+        "p25": 301.75,
+        "median": 504.5,
+        "p75": 762.0,
+        "p95": 1283.3499999999997,
+        "max": 2889.0
+      },
+      "total_senses": {
+        "mean": 32.830666666666666,
+        "std": 16.931817696944726,
+        "min": 2.0,
+        "p5": 10.0,
+        "p25": 21.0,
+        "median": 30.0,
+        "p75": 42.0,
+        "p95": 64.0,
+        "max": 130.0
+      },
+      "total_actions": {
+        "mean": 607.7273333333334,
+        "std": 402.26209554870115,
+        "min": 3.0,
+        "p5": 112.95,
+        "p25": 325.75,
+        "median": 534.0,
+        "p75": 800.5,
+        "p95": 1340.0,
+        "max": 2964.0
+      },
+      "cost_original": {
+        "mean": 591.312,
+        "std": 395.8919110811768,
+        "min": 2.0,
+        "p5": 103.475,
+        "p25": 314.875,
+        "median": 518.25,
+        "p75": 780.625,
+        "p95": 1311.6749999999997,
+        "max": 2926.5
+      }
+    },
+    "improved_b": {
+      "success_rate": 1.0,
+      "capped": 0,
+      "total_moves": {
+        "mean": 112.87666666666667,
+        "std": 63.35450511027137,
+        "min": 1.0,
+        "p5": 28.950000000000003,
+        "p25": 68.0,
+        "median": 102.0,
+        "p75": 145.0,
+        "p95": 236.04999999999995,
+        "max": 515.0
+      },
+      "total_senses": {
+        "mean": 84.21133333333333,
+        "std": 31.958090544592825,
+        "min": 2.0,
+        "p5": 32.95,
+        "p25": 63.0,
+        "median": 82.0,
+        "p75": 103.0,
+        "p95": 140.0,
+        "max": 218.0
+      },
+      "total_actions": {
+        "mean": 197.088,
+        "std": 92.47758823385463,
+        "min": 3.0,
+        "p5": 62.0,
+        "p25": 133.75,
+        "median": 186.0,
+        "p75": 247.0,
+        "p95": 369.04999999999995,
+        "max": 697.0
+      },
+      "cost_original": {
+        "mean": 154.98233333333334,
+        "std": 77.6377416843431,
+        "min": 2.0,
+        "p5": 44.975,
+        "p25": 101.5,
+        "median": 143.75,
+        "p75": 196.125,
+        "p95": 303.025,
+        "max": 606.0
+      }
+    }
+  },
+  "paired": {
+    "total_moves": {
+      "mean_diff": 462.02,
+      "ci_low": 443.52,
+      "ci_high": 480.2658,
+      "median_diff": 393.0,
+      "pct_reduction_of_means": 80.36574688784651,
+      "pct_ci_low": 79.54569284712001,
+      "pct_ci_high": 81.16146956540231,
+      "improved_lower": 1421,
+      "baseline_lower": 77,
+      "ties": 2,
+      "sign_test_p": 7.44e-321
+    },
+    "total_senses": {
+      "mean_diff": -51.38066666666667,
+      "ci_low": -53.11735,
+      "ci_high": -49.664,
+      "median_diff": -50.0,
+      "pct_reduction_of_means": -156.50205092799413,
+      "pct_ci_low": -164.4308034177251,
+      "pct_ci_high": -149.0980140073878,
+      "improved_lower": 85,
+      "baseline_lower": 1408,
+      "ties": 7,
+      "sign_test_p": 1.50278006258538e-309
+    },
+    "total_actions": {
+      "mean_diff": 410.63933333333335,
+      "ci_low": 391.52611666666667,
+      "ci_high": 429.52498333333335,
+      "median_diff": 337.0,
+      "pct_reduction_of_means": 67.5696666597191,
+      "pct_ci_low": 66.3443217443041,
+      "pct_ci_high": 68.74972544832325,
+      "improved_lower": 1321,
+      "baseline_lower": 179,
+      "ties": 0,
+      "sign_test_p": 3.052113472254548e-215
+    },
+    "cost_original": {
+      "mean_diff": 436.32966666666664,
+      "ci_low": 417.4807916666667,
+      "ci_high": 454.80739166666666,
+      "median_diff": 367.25,
+      "pct_reduction_of_means": 73.79009163802979,
+      "pct_ci_low": 72.75975980998382,
+      "pct_ci_high": 74.78914392034791,
+      "improved_lower": 1375,
+      "baseline_lower": 125,
+      "ties": 0,
+      "sign_test_p": 1.6801361941414025e-266
+    }
+  },
+  "baseline_fewer_moves": {
+    "count": 77,
+    "mean_start_lost_bfs_when_baseline_wins": 36.18181818181818,
+    "mean_start_lost_bfs_otherwise": 34.768095572733664,
+    "mean_moves_baseline_when_it_wins": 105.66233766233766,
+    "mean_moves_improved_when_baseline_wins": 152.7012987012987,
+    "median_start_lost_bfs_all": 35.0
+  },
+  "by_start_distance": [
+    {
+      "band": "near",
+      "pairs": 499,
+      "bfs_range": [
+        1.0,
+        27.0
+      ],
+      "baseline_mean_moves": 549.0300601202405,
+      "improved_mean_moves": 84.37274549098197,
+      "baseline_fewer_moves": 30
+    },
+    {
+      "band": "middle",
+      "pairs": 483,
+      "bfs_range": [
+        28.0,
+        41.0
+      ],
+      "baseline_mean_moves": 622.5486542443064,
+      "improved_mean_moves": 119.06211180124224,
+      "baseline_fewer_moves": 8
+    },
+    {
+      "band": "far",
+      "pairs": 518,
+      "bfs_range": [
+        42.0,
+        84.0
+      ],
+      "baseline_mean_moves": 555.3822393822394,
+      "improved_mean_moves": 134.56756756756758,
+      "baseline_fewer_moves": 39
+    }
+  ]
+}

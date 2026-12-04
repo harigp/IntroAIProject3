@@ -1,0 +1,512 @@
+{
+  "all_states": {
+    "entropy": {
+      "mean_baseline": 9.244258660376381,
+      "mean_improved": 7.681878560761962,
+      "median_baseline": 9.927351951599121,
+      "median_improved": 8.081701278686523,
+      "cohens_d": -1.0846888401885582
+    },
+    "max_prob": {
+      "mean_baseline": 0.010676003883279673,
+      "mean_improved": 0.033519085624461716,
+      "median_baseline": 0.0018223316874355078,
+      "median_improved": 0.010865996591746807,
+      "cohens_d": 0.649254265644042
+    },
+    "n_possible": {
+      "mean_baseline": 1065.1642863959823,
+      "mean_improved": 1032.8537438436977,
+      "median_baseline": 1074.0,
+      "median_improved": 1039.0,
+      "cohens_d": -0.8751561986060377
+    },
+    "top10_mass": {
+      "mean_baseline": 0.07371925374750336,
+      "mean_improved": 0.20121360541701866,
+      "median_baseline": 0.017588062211871147,
+      "median_improved": 0.09926201403141022,
+      "cohens_d": 0.776023607943768
+    },
+    "expected_dist": {
+      "mean_baseline": 27.030773418175027,
+      "mean_improved": 22.086220218874455,
+      "median_baseline": 27.549224853515625,
+      "median_improved": 21.908686637878418,
+      "cohens_d": -0.4901893860635619
+    },
+    "dist_to_max": {
+      "mean_baseline": 22.13292584064564,
+      "mean_improved": 21.954030686799804,
+      "median_baseline": 17.0,
+      "median_improved": 19.0,
+      "cohens_d": -0.009612671861239236
+    },
+    "dispersion": {
+      "mean_baseline": 13.757712405749915,
+      "mean_improved": 11.435741340539595,
+      "median_baseline": 15.800662994384766,
+      "median_improved": 12.102607727050781,
+      "cohens_d": -0.5180279614685275
+    },
+    "prob_here": {
+      "mean_baseline": 0.0036081133175672538,
+      "mean_improved": 0.005578926160802078,
+      "median_baseline": 0.0010312119266018271,
+      "median_improved": 0.0,
+      "cohens_d": 0.11776308687854864
+    },
+    "mass_nearby": {
+      "mean_baseline": 0.1669821972907669,
+      "mean_improved": 0.23225557433417818,
+      "median_baseline": 0.08991493284702301,
+      "median_improved": 0.040097154676914215,
+      "cohens_d": 0.2828591356949759
+    },
+    "dist_to_centre": {
+      "mean_baseline": 11.754586624735628,
+      "mean_improved": 7.872428809978806,
+      "median_baseline": 11.199094772338867,
+      "median_improved": 5.831278324127197,
+      "cohens_d": -0.5552713733207709
+    },
+    "_n": {
+      "baseline": 911591,
+      "improved": 295632
+    }
+  },
+  "balanced": {
+    "entropy": {
+      "mean_baseline": 9.238477421247165,
+      "mean_improved": 7.681940453385512,
+      "median_baseline": 9.925986289978027,
+      "median_improved": 8.086530685424805,
+      "cohens_d": -1.0158549033593203
+    },
+    "max_prob": {
+      "mean_baseline": 0.01074255640653583,
+      "mean_improved": 0.033548038103266155,
+      "median_baseline": 0.001830728375352919,
+      "median_improved": 0.010828406549990177,
+      "cohens_d": 0.5300665424286181
+    },
+    "n_possible": {
+      "mean_baseline": 1065.0946066666668,
+      "mean_improved": 1032.8554266666667,
+      "median_baseline": 1074.0,
+      "median_improved": 1039.0,
+      "cohens_d": -0.7922344493558933
+    },
+    "top10_mass": {
+      "mean_baseline": 0.07413876206682996,
+      "mean_improved": 0.20133309016405915,
+      "median_baseline": 0.017666999250650406,
+      "median_improved": 0.09899969026446342,
+      "cohens_d": 0.6811849019192757
+    },
+    "expected_dist": {
+      "mean_baseline": 26.954269310013455,
+      "mean_improved": 22.077224481966496,
+      "median_baseline": 27.448942184448242,
+      "median_improved": 21.901134490966797,
+      "cohens_d": -0.46822087746749375
+    },
+    "dist_to_max": {
+      "mean_baseline": 22.02638,
+      "mean_improved": 21.940593333333332,
+      "median_baseline": 17.0,
+      "median_improved": 19.0,
+      "cohens_d": -0.0047748662475467895
+    },
+    "dispersion": {
+      "mean_baseline": 13.734566906434695,
+      "mean_improved": 11.440456183493138,
+      "median_baseline": 15.791046142578125,
+      "median_improved": 12.108392715454102,
+      "cohens_d": -0.4708055582266156
+    },
+    "prob_here": {
+      "mean_baseline": 0.003641796238903942,
+      "mean_improved": 0.005664228530252286,
+      "median_baseline": 0.0010314791579730809,
+      "median_improved": 0.0,
+      "cohens_d": 0.09979185462202919
+    },
+    "mass_nearby": {
+      "mean_baseline": 0.1678278210712865,
+      "mean_improved": 0.23259092069279907,
+      "median_baseline": 0.09026578813791275,
+      "median_improved": 0.03983055241405964,
+      "cohens_d": 0.24758127470899102
+    },
+    "dist_to_centre": {
+      "mean_baseline": 11.69470643176177,
+      "mean_improved": 7.862933145204394,
+      "median_baseline": 11.13045072555542,
+      "median_improved": 5.83341646194458,
+      "cohens_d": -0.5636542509696649
+    },
+    "_n": {
+      "baseline": 150000,
+      "improved": 150000
+    }
+  },
+  "per_episode": {
+    "entropy": {
+      "mean_baseline": 9.076260628189571,
+      "mean_improved": 7.685909654205325,
+      "median_baseline": 9.92509937286377,
+      "median_improved": 8.055072784423828,
+      "cohens_d": -0.8720885109554436
+    },
+    "max_prob": {
+      "mean_baseline": 0.013052303843507933,
+      "mean_improved": 0.03284413148286941,
+      "median_baseline": 0.0018281082157045603,
+      "median_improved": 0.010734626557677984,
+      "cohens_d": 0.4710442851298017
+    },
+    "n_possible": {
+      "mean_baseline": 1072.8636930229425,
+      "mean_improved": 1043.2061320328728,
+      "median_baseline": 1080.0,
+      "median_improved": 1050.0,
+      "cohens_d": -0.835548296493824
+    },
+    "top10_mass": {
+      "mean_baseline": 0.08929089850641228,
+      "mean_improved": 0.2007579425950822,
+      "median_baseline": 0.01776280254125595,
+      "median_improved": 0.09898559376597404,
+      "cohens_d": 0.5836717398465281
+    },
+    "expected_dist": {
+      "mean_baseline": 25.923229538269474,
+      "mean_improved": 21.075134672981488,
+      "median_baseline": 26.74365997314453,
+      "median_improved": 20.16413688659668,
+      "cohens_d": -0.4508998396717178
+    },
+    "dist_to_max": {
+      "mean_baseline": 20.872744219474672,
+      "mean_improved": 20.789499232367017,
+      "median_baseline": 15.0,
+      "median_improved": 17.0,
+      "cohens_d": -0.004541962413669473
+    },
+    "dispersion": {
+      "mean_baseline": 13.205586464725355,
+      "mean_improved": 10.910147236476936,
+      "median_baseline": 15.7044677734375,
+      "median_improved": 11.104022979736328,
+      "cohens_d": -0.4616249335408608
+    },
+    "prob_here": {
+      "mean_baseline": 0.004511318161568742,
+      "mean_improved": 0.005926624980820221,
+      "median_baseline": 0.0010389843955636024,
+      "median_improved": 0.0,
+      "cohens_d": 0.06846426865833258
+    },
+    "mass_nearby": {
+      "mean_baseline": 0.19650251591784604,
+      "mean_improved": 0.2611959736558515,
+      "median_baseline": 0.0952799841761589,
+      "median_improved": 0.0675528459250927,
+      "cohens_d": 0.23236460147613097
+    },
+    "dist_to_centre": {
+      "mean_baseline": 11.163827560470361,
+      "mean_improved": 7.519847845097084,
+      "median_baseline": 10.295133590698242,
+      "median_improved": 5.278369426727295,
+      "cohens_d": -0.5273479628428124
+    },
+    "_n": {
+      "baseline": 89049,
+      "improved": 88584
+    }
+  },
+  "by_stage": {
+    "early": {
+      "entropy": {
+        "mean_baseline": 9.8428024762391,
+        "mean_improved": 9.17743374256299,
+        "median_baseline": 10.03043270111084,
+        "median_improved": 9.3977632522583,
+        "cohens_d": -0.9686307532163048
+      },
+      "max_prob": {
+        "mean_baseline": 0.002559655730951958,
+        "mean_improved": 0.005119506400864823,
+        "median_baseline": 0.0012657435145229101,
+        "median_improved": 0.002860951703041792,
+        "cohens_d": 0.31879709624425734
+      },
+      "n_possible": {
+        "mean_baseline": 1090.0576942406271,
+        "mean_improved": 1076.6995793370352,
+        "median_baseline": 1091.0,
+        "median_improved": 1080.0,
+        "cohens_d": -0.8689222515050131
+      },
+      "top10_mass": {
+        "mean_baseline": 0.023170007282991154,
+        "mean_improved": 0.045600649913678605,
+        "median_baseline": 0.01254941150546074,
+        "median_improved": 0.02810097485780716,
+        "cohens_d": 0.448809764044282
+      },
+      "expected_dist": {
+        "mean_baseline": 31.081761825534812,
+        "mean_improved": 29.308379438552073,
+        "median_baseline": 30.542137145996094,
+        "median_improved": 30.098628997802734,
+        "cohens_d": -0.20529142837947006
+      },
+      "dist_to_max": {
+        "mean_baseline": 29.90762890742788,
+        "mean_improved": 32.34504459027427,
+        "median_baseline": 27.0,
+        "median_improved": 28.0,
+        "cohens_d": 0.11864320407743219
+      },
+      "dispersion": {
+        "mean_baseline": 15.781996975648973,
+        "mean_improved": 14.625354669849498,
+        "median_baseline": 16.58660888671875,
+        "median_improved": 15.840821266174316,
+        "cohens_d": -0.3918913822525019
+      },
+      "prob_here": {
+        "mean_baseline": 0.0013510349334585954,
+        "mean_improved": 0.0003199596153218831,
+        "median_baseline": 0.0009848785120993853,
+        "median_improved": 0.0,
+        "cohens_d": -0.29386701151563965
+      },
+      "mass_nearby": {
+        "mean_baseline": 0.09655385376223026,
+        "mean_improved": 0.06693759218148304,
+        "median_baseline": 0.0752287209033966,
+        "median_improved": 0.007858969271183014,
+        "cohens_d": -0.2274780590763514
+      },
+      "dist_to_centre": {
+        "mean_baseline": 14.02372892576022,
+        "mean_improved": 11.884169566021969,
+        "median_baseline": 13.99516487121582,
+        "median_improved": 11.19322681427002,
+        "cohens_d": -0.29695045143566245
+      },
+      "_n": {
+        "baseline": 29847,
+        "improved": 29715
+      }
+    },
+    "middle": {
+      "entropy": {
+        "mean_baseline": 9.402005547905407,
+        "mean_improved": 7.856602038563909,
+        "median_baseline": 9.946873664855957,
+        "median_improved": 8.102968215942383,
+        "cohens_d": -1.3951156722822333
+      },
+      "max_prob": {
+        "mean_baseline": 0.0068352721258451215,
+        "mean_improved": 0.019687533471402965,
+        "median_baseline": 0.0017479462549090385,
+        "median_improved": 0.010425818152725697,
+        "cohens_d": 0.5783638409825191
+      },
+      "n_possible": {
+        "mean_baseline": 1075.746278251455,
+        "mean_improved": 1041.3634121621621,
+        "median_baseline": 1079.0,
+        "median_improved": 1044.0,
+        "cohens_d": -1.4113085081241319
+      },
+      "top10_mass": {
+        "mean_baseline": 0.05357149798203235,
+        "mean_improved": 0.14829982079125034,
+        "median_baseline": 0.016998267732560635,
+        "median_improved": 0.09629698842763901,
+        "cohens_d": 0.7913749380175857
+      },
+      "expected_dist": {
+        "mean_baseline": 27.63052989347876,
+        "mean_improved": 21.33436118378027,
+        "median_baseline": 27.78016471862793,
+        "median_improved": 20.92496967315674,
+        "cohens_d": -0.683064052094896
+      },
+      "dist_to_max": {
+        "mean_baseline": 21.309243470023006,
+        "mean_improved": 19.949087837837837,
+        "median_baseline": 17.0,
+        "median_improved": 18.0,
+        "cohens_d": -0.08675482812687957
+      },
+      "dispersion": {
+        "mean_baseline": 13.984618956987195,
+        "mean_improved": 11.678713734625159,
+        "median_baseline": 15.770917892456055,
+        "median_improved": 11.59581184387207,
+        "cohens_d": -0.5278226823828999
+      },
+      "prob_here": {
+        "mean_baseline": 0.0027138080289451534,
+        "mean_improved": 0.002278689251037376,
+        "median_baseline": 0.001064080512151122,
+        "median_improved": 0.0,
+        "cohens_d": -0.04029958912600094
+      },
+      "mass_nearby": {
+        "mean_baseline": 0.1493193429515651,
+        "mean_improved": 0.1946116861827959,
+        "median_baseline": 0.08952254801988602,
+        "median_improved": 0.047563476487994194,
+        "cohens_d": 0.2022145080492108
+      },
+      "dist_to_centre": {
+        "mean_baseline": 12.140971681458927,
+        "mean_improved": 6.809466492768087,
+        "median_baseline": 11.783097743988037,
+        "median_improved": 5.41567587852478,
+        "cohens_d": -0.8654565356657209
+      },
+      "_n": {
+        "baseline": 29556,
+        "improved": 29600
+      }
+    },
+    "late": {
+      "entropy": {
+        "mean_baseline": 7.979765607415926,
+        "mean_improved": 5.999035047537449,
+        "median_baseline": 8.301090240478516,
+        "median_improved": 5.967922210693359,
+        "cohens_d": -1.2659186426042166
+      },
+      "max_prob": {
+        "mean_baseline": 0.02981425006433706,
+        "mean_improved": 0.07429660800926843,
+        "median_baseline": 0.009602411650121212,
+        "median_improved": 0.05019522085785866,
+        "cohens_d": 0.7842549801261202
+      },
+      "n_possible": {
+        "mean_baseline": 1052.6792821965864,
+        "mean_improved": 1011.0658717414329,
+        "median_baseline": 1059.0,
+        "median_improved": 1016.0,
+        "cohens_d": -1.065920399353796
+      },
+      "top10_mass": {
+        "mean_baseline": 0.19147105239712345,
+        "mean_improved": 0.4113308817942803,
+        "median_baseline": 0.08687246590852737,
+        "median_improved": 0.37902286648750305,
+        "cohens_d": 0.9892811665728108
+      },
+      "expected_dist": {
+        "mean_baseline": 19.027605087194317,
+        "mean_improved": 12.45427393538971,
+        "median_baseline": 17.509512901306152,
+        "median_improved": 10.182916641235352,
+        "cohens_d": -0.7452434845918846
+      },
+      "dist_to_max": {
+        "mean_baseline": 11.341428860554544,
+        "mean_improved": 9.907786395162116,
+        "median_baseline": 7.0,
+        "median_improved": 7.0,
+        "cohens_d": -0.12790982892365194
+      },
+      "dispersion": {
+        "mean_baseline": 9.835040392377378,
+        "mean_improved": 6.361069467238047,
+        "median_baseline": 9.10403823852539,
+        "median_improved": 4.8893914222717285,
+        "cohens_d": -0.7835373986191251
+      },
+      "prob_here": {
+        "mean_baseline": 0.009485081333302748,
+        "mean_improved": 0.01530791436335312,
+        "median_baseline": 0.001247856649570167,
+        "median_improved": 0.0,
+        "cohens_d": 0.17771098218105374
+      },
+      "mass_nearby": {
+        "mean_baseline": 0.34416876362580207,
+        "mean_improved": 0.5257517396442113,
+        "median_baseline": 0.24574332684278488,
+        "median_improved": 0.5894391536712646,
+        "cohens_d": 0.5953630073809746
+      },
+      "dist_to_centre": {
+        "mean_baseline": 7.310358367670509,
+        "mean_improved": 3.807437721473297,
+        "median_baseline": 5.240974187850952,
+        "median_improved": 2.711986780166626,
+        "cohens_d": -0.7066025385004459
+      },
+      "_n": {
+        "baseline": 29646,
+        "improved": 29269
+      }
+    }
+  },
+  "per_episode_k": 60,
+  "balanced_n": 150000,
+  "correlation_differences": [
+    {
+      "pair": [
+        "dist_to_max",
+        "dist_to_centre"
+      ],
+      "r_baseline": 0.45013093738763277,
+      "r_improved": 0.8186805187957342
+    },
+    {
+      "pair": [
+        "dist_to_max",
+        "expected_dist"
+      ],
+      "r_baseline": 0.546942253840432,
+      "r_improved": 0.8837234445076617
+    },
+    {
+      "pair": [
+        "dist_to_max",
+        "dispersion"
+      ],
+      "r_baseline": 0.5292922428153424,
+      "r_improved": 0.7461065032756108
+    },
+    {
+      "pair": [
+        "entropy",
+        "dist_to_max"
+      ],
+      "r_baseline": 0.4722214797188197,
+      "r_improved": 0.6635243386237049
+    },
+    {
+      "pair": [
+        "dist_to_max",
+        "mass_nearby"
+      ],
+      "r_baseline": -0.5093723092631265,
+      "r_improved": -0.6807248309383137
+    },
+    {
+      "pair": [
+        "n_possible",
+        "dispersion"
+      ],
+      "r_baseline": 0.45106571472012447,
+      "r_improved": 0.2856451963759239
+    }
+  ]
+}
