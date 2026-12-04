@@ -1,0 +1,19 @@
+feature,definition,train_mean,train_std,min,max,mean_baseline_b,mean_improved_b,most_correlated,kept
+entropy,"H = -sum_b P(b) log2 P(b), in bits",8.719249,1.6816328,2.9199953,10.117643,9.1855545,7.5883837,norm_entropy (+1.00),1
+norm_entropy,"H / log2(n_open): 1 = uniform over the ship, 0 = certain",0.8629235,0.16634963,0.28935382,0.99987173,0.90904844,0.7510635,entropy (+1.00),0
+max_prob,max_b P(b),0.017696248,0.035685517,0.00090009003,0.39977583,0.012197809,0.031030817,top5_mass (+0.98),1
+mean_prob,mean of P over open cells (= 1 / n_open),0.0009086252,6.293491e-06,0.00089928054,0.00091827364,0.000908471,0.00090899906,n_open (-1.00),1
+std_prob,standard deviation of P over open cells,0.0016477277,0.0020261232,2.6979767e-05,0.014241168,0.0011660267,0.0028159274,top10_mass (+0.99),1
+n_possible,number of cells with P(b) > 0,1059.3593,39.75738,823.0,1111.0,1072.051,1028.5798,frac_possible (+0.99),1
+frac_possible,n_possible / n_open,0.9625251,0.035791483,0.745471,0.99910074,0.97390205,0.9349344,n_possible (+0.99),0
+top5_mass,sum of the 5 largest P(b),0.070791945,0.123260036,0.00450045,0.8170004,0.049192455,0.12317406,top10_mass (+0.99),1
+top10_mass,sum of the 10 largest P(b),0.11750525,0.18301727,0.0090009,0.94539744,0.08193755,0.20376247,top5_mass (+0.99),0
+prob_here,"P(x), probability at the bot's own cell",0.0044542667,0.017982218,0.0,0.39977583,0.0041100485,0.00528905,max_prob (+0.47),1
+dist_to_max,BFS distance from x to the nearest most-probable cell,22.210974,18.897423,0.0,82.0,22.412048,21.723337,expected_dist (+0.68),1
+expected_dist,"E[d(x, B)] = sum_b P(b) d(x, b), BFS distance",25.3326,10.595461,3.166055,54.08313,26.747843,21.900412,dist_to_centre (+0.90),1
+mass_nearby,"sum of P(b) over cells with d(x, b) <= 10",0.19472267,0.2452808,6.6697106e-11,0.9905792,0.18322629,0.22260316,dispersion (-0.83),1
+dispersion,"sqrt(sum_b P(b) ||b - mu||^2), mu = probability-weighted centre (grid units)",12.977627,4.8050733,2.0691392,22.880802,13.730948,11.150703,entropy (+0.90),1
+dist_to_centre,Euclidean distance from x to mu (grid units),10.7364435,7.3032827,0.03596274,30.451303,11.777825,8.210928,expected_dist (+0.90),1
+n_open,number of open cells in the ship,1100.6165,7.6093388,1089.0,1112.0,1100.8008,1100.1696,mean_prob (-1.00),0
+row_norm,row(x) / (H - 1),0.54662806,0.27078378,0.0,1.0,0.5185121,0.61481345,dispersion (-0.31),1
+col_norm,col(x) / (W - 1),0.45582762,0.29600134,0.0,1.0,0.46989006,0.42172405,dispersion (+0.26),1

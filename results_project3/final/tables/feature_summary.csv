@@ -1,0 +1,19 @@
+feature,definition,train_mean,train_std,min,max,mean_baseline_b,mean_improved_b,most_correlated,kept
+entropy,"H = -sum_b P(b) log2 P(b), in bits",8.861019,1.5920423,1.9106766,10.124122,9.237901,7.685632,norm_entropy (+1.00),1
+norm_entropy,"H / log2(n_open): 1 = uniform over the ship, 0 = certain",0.87724274,0.15760091,0.18928689,0.9998724,0.9145472,0.7609009,entropy (+1.00),0
+max_prob,max_b P(b),0.016325485,0.036783334,0.00089605735,0.6520077,0.010875103,0.03332367,top5_mass (+0.96),1
+mean_prob,mean of P over open cells (= 1 / n_open),0.0009105776,7.0767433e-06,0.0008952551,0.0009293681,0.00091051764,0.0009107644,n_open (-1.00),0
+std_prob,standard deviation of P over open cells,0.0015095134,0.001951365,2.6798762e-05,0.02028718,0.0011025908,0.0027785895,top10_mass (+0.99),1
+n_possible,number of cells with P(b) > 0,1057.6318,39.82884,647.0,1116.0,1065.4324,1033.3037,frac_possible (+0.98),1
+frac_possible,n_possible / n_open,0.96299773,0.035490707,0.58979034,0.99910474,0.97004044,0.9410332,n_possible (+0.98),0
+top5_mass,sum of the 5 largest P(b),0.06377652,0.118815355,0.0044802865,0.94317013,0.04439157,0.124232665,top10_mass (+0.99),0
+top10_mass,sum of the 10 largest P(b),0.10510473,0.17364597,0.008960573,0.990582,0.07461231,0.20020194,top5_mass (+0.99),0
+prob_here,"P(x), probability at the bot's own cell",0.0040616146,0.016622882,0.0,0.6520077,0.0036181246,0.005444733,top5_mass (+0.45),1
+dist_to_max,BFS distance from x to the nearest most-probable cell,22.168747,18.646194,0.0,97.0,22.203657,22.059874,expected_dist (+0.67),1
+expected_dist,"E[d(x, B)] = sum_b P(b) d(x, b), BFS distance",25.828022,10.285041,1.1104568,65.32095,27.006218,22.153572,dist_to_centre (+0.88),1
+mass_nearby,"sum of P(b) over cells with d(x, b) <= 10",0.18208702,0.2312576,0.0,0.99990654,0.16712983,0.22873427,dispersion (-0.84),1
+dispersion,"sqrt(sum_b P(b) ||b - mu||^2), mu = probability-weighted centre (grid units)",13.196156,4.592494,1.1954718,25.691061,13.752915,11.459786,entropy (+0.87),1
+dist_to_centre,Euclidean distance from x to mu (grid units),10.808118,7.1858425,0.0010582997,33.711357,11.748606,7.875,expected_dist (+0.88),1
+n_open,number of open cells in the ship,1098.2701,8.519458,1076.0,1117.0,1098.3416,1098.0475,mean_prob (-1.00),1
+row_norm,row(x) / (H - 1),0.49190214,0.274892,0.0,1.0,0.49274236,0.48928174,col_norm (+0.02),1
+col_norm,col(x) / (W - 1),0.49277985,0.27490503,0.0,1.0,0.49513444,0.48543665,norm_entropy (+0.04),1

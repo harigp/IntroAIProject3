@@ -5,6 +5,9 @@ Examples:
     python -m project3.cli generate --preset final --processes 6
     python -m project3.cli generate --preset dev --layouts 10 --out data_project3/dev10
     python -m project3.cli summary --data data_project3/debug
+    python -m project3.cli features --data data_project3/final
+    python -m project3.cli split --data data_project3/final
+    python -m project3.cli feature-report --data data_project3/final
 """
 from __future__ import annotations
 
@@ -43,6 +46,48 @@ def cmd_summary(args) -> None:
     print(json.dumps(summarize_episodes(ds.episodes, ds.states), indent=2))
 
 
+def cmd_features(args) -> None:
+    from .features import compute_dataset_features
+
+    X = compute_dataset_features(args.data, processes=args.processes)
+    print(f"features: {X.shape[0]:,} states x {X.shape[1]} features -> "
+          f"{Path(args.data) / 'features.npz'}")
+
+
+def cmd_split(args) -> None:
+    import numpy as np
+
+    from .episodes import EpisodeDataset
+    from .split import PARTS, layout_split, part_masks, save_split
+
+    ds = EpisodeDataset(args.data)
+    split = layout_split(ds.states["layout_id"], seed=args.seed)
+    save_split(split, Path(args.data) / "split.json", args.seed)
+    masks = part_masks(ds.states["layout_id"], split)
+    ep_layouts = np.array([int(e["layout_id"]) for e in ds.episodes])
+    for p in PARTS:
+        n_ep = int(np.isin(ep_layouts, split[p]).sum())
+        print(f"{p:5s}: {len(split[p]):3d} layouts, {n_ep:5d} episodes, "
+              f"{int(masks[p].sum()):9,d} states")
+
+
+def cmd_feature_report(args) -> None:
+    from .feature_report import run
+
+    result = run(args.data)
+    print("kept features:", ", ".join(result["kept"]))
+    for d in result["dropped"]:
+        print(f"dropped {d['feature']}: {d['reason']}")
+    print("tables and figures in", result["out_dir"])
+
+
+def cmd_report_figures(args) -> None:
+    from .report_figures import run
+
+    info = run(args.data)
+    print(json.dumps(info, indent=2))
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description="Project 3: ML on LocatorBot episodes")
     sub = parser.add_subparsers(dest="command", required=True)
@@ -63,6 +108,24 @@ def main() -> None:
     s = sub.add_parser("summary", help="print the sanity summary of a dataset")
     s.add_argument("--data", required=True)
     s.set_defaults(func=cmd_summary)
+
+    f = sub.add_parser("features", help="compute engineered features for every state")
+    f.add_argument("--data", required=True)
+    f.add_argument("--processes", type=int, default=max(1, (os.cpu_count() or 2) - 2))
+    f.set_defaults(func=cmd_features)
+
+    sp = sub.add_parser("split", help="split layouts 70/15/15 into train/val/test")
+    sp.add_argument("--data", required=True)
+    sp.add_argument("--seed", type=int, default=0)
+    sp.set_defaults(func=cmd_split)
+
+    fr = sub.add_parser("feature-report", help="feature statistics, correlations, selection")
+    fr.add_argument("--data", required=True)
+    fr.set_defaults(func=cmd_feature_report)
+
+    rf = sub.add_parser("report-figures", help="descriptive figures for the report")
+    rf.add_argument("--data", required=True)
+    rf.set_defaults(func=cmd_report_figures)
 
     args = parser.parse_args()
     args.func(args)

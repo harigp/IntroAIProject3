@@ -1,0 +1,38 @@
+{
+  "kept": [
+    "entropy",
+    "max_prob",
+    "mean_prob",
+    "std_prob",
+    "n_possible",
+    "top5_mass",
+    "prob_here",
+    "dist_to_max",
+    "expected_dist",
+    "mass_nearby",
+    "dispersion",
+    "dist_to_centre",
+    "row_norm",
+    "col_norm"
+  ],
+  "dropped": [
+    {
+      "feature": "norm_entropy",
+      "reason": "|r| = 1.000 with entropy"
+    },
+    {
+      "feature": "frac_possible",
+      "reason": "|r| = 0.986 with n_possible"
+    },
+    {
+      "feature": "top10_mass",
+      "reason": "|r| = 0.987 with std_prob"
+    },
+    {
+      "feature": "n_open",
+      "reason": "|r| = 1.000 with mean_prob"
+    }
+  ],
+  "rule_abs_r": 0.98,
+  "sample_per_strategy": 4182
+}
