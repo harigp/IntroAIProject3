@@ -66,9 +66,6 @@ class PCA:
     def transform(self, X: np.ndarray) -> np.ndarray:
         return (np.asarray(X, dtype=np.float64) - self.mean_) @ self.components_.T
 
-    def fit_transform(self, X: np.ndarray) -> np.ndarray:
-        return self.fit(X).transform(X)
-
 
 def randomized_svd(A: np.ndarray, k: int, oversample: int = 10, power_iters: int = 4,
                    seed: int = 0) -> tuple[np.ndarray, np.ndarray]:

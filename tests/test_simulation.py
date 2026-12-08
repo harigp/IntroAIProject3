@@ -77,7 +77,7 @@ class TestWorld(unittest.TestCase):
 
     def test_blocked_cells_not_enterable(self):
         start = SMALL.index_of((0, 1))
-        w = World(SMALL, DetectorA(0), start, 0, np.random.default_rng(0))
+        World(SMALL, DetectorA(0), start, 0, np.random.default_rng(0))
         legal = {SMALL.cell_of(i) for i in SMALL.neighbors[start]}
         self.assertEqual(legal, {(0, 0), (0, 2)})   # (1,1) is blocked
 

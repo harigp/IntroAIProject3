@@ -102,7 +102,7 @@ def run(d: Data, log=print) -> dict:
         if best is None or m.history["val_mse"][-1] < best[0]:
             best = (m.history["val_mse"][-1], l2, m)
     lin = best[2]
-    w_cf, b_cf = closed_form(Z["train"].astype(np.float64), y["train"], best[1])
+    w_cf, _ = closed_form(Z["train"].astype(np.float64), y["train"], best[1])
     res["linear"] = {"chosen_l2": best[1], "l2_search": search, "weights": dict(zip(d.kept, lin.w.tolist())),
                      "bias": lin.b, "max_abs_diff_to_closed_form": float(np.abs(lin.w - w_cf).max()),
                      "history": {k: v[::10] for k, v in lin.history.items()}}

@@ -148,7 +148,6 @@ class TestImprovedStrategiesTerminate(unittest.TestCase):
     def test_information_hiding_prefix_property(self):
         # Same check as for the baseline: with k = 0 the observations before
         # discovery do not depend on where the LostBot is.
-        from where_is_it.strategies import Move, Sense  # noqa: F401
         traces = []
         for lostbot in (5, 20):
             strat = ImprovedA(10, 1.0)

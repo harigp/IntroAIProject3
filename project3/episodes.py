@@ -59,7 +59,6 @@ from .config import GenerationConfig
 
 # Action codes (stored as int8)
 MOVE, SENSE, NONE = 0, 1, -1
-ACTION_NAMES = {MOVE: "MOVE", SENSE: "SENSE", NONE: "NONE"}
 # Outcome codes for the most recent reading before a state
 NO_OUTCOME = -1
 OUTCOME_CODE = {Outcome.NO_PING: 0, Outcome.PING: 1, Outcome.FOUND: 2}

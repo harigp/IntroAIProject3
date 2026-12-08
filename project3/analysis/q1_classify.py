@@ -118,7 +118,7 @@ def run(d: Data) -> dict:
                                    for g in range(3)}
     # Per-episode majority vote: label every test episode by the majority of its states
     ep = st["episode_id"][rows["test"]]
-    ue, inv = np.unique(ep, return_inverse=True)
+    _, inv = np.unique(ep, return_inverse=True)
     votes = np.bincount(inv, weights=pred) / np.bincount(inv)
     ep_true = np.bincount(inv, weights=yt) / np.bincount(inv)
     res["logistic"]["episode_vote"] = classification_metrics(ep_true.round().astype(int),

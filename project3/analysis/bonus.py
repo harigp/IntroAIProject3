@@ -89,7 +89,6 @@ def _ship(lid):
 
 
 def _rollout(ship, P, pos, plan_or_step, lostbot, seeds, own: bool):
-    from where_is_it.detectors import Outcome
     from where_is_it.pathfinding import shortest_path
     from where_is_it.strategies import ImprovedB, Move, Sense
     from where_is_it.world import World
