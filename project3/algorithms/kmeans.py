@@ -27,7 +27,7 @@ from __future__ import annotations
 import numpy as np
 
 
-def squared_distances(X: np.ndarray, C: np.ndarray) -> np.ndarray:
+def squaredDistances(X: np.ndarray, C: np.ndarray) -> np.ndarray:
     """||x - c||^2 for every row of X and C, via ||x||^2 - 2 x.c + ||c||^2."""
     d = (X ** 2).sum(axis=1)[:, None] - 2 * X @ C.T + (C ** 2).sum(axis=1)[None, :]
     return np.maximum(d, 0.0)
@@ -39,19 +39,19 @@ class KMeans:
         self.k, self.n_init, self.max_iter, self.tol, self.seed = k, n_init, max_iter, tol, seed
 
     def _init_centres(self, X, rng):
-        centres = [X[rng.integers(len(X))]]
-        d2 = squared_distances(X, np.array(centres))[:, 0]
+        cs = [X[rng.integers(len(X))]]
+        d2 = squaredDistances(X, np.array(cs))[:, 0]
         for _ in range(1, self.k):
             p = d2 / d2.sum() if d2.sum() > 0 else None
-            centres.append(X[rng.choice(len(X), p=p)])
-            d2 = np.minimum(d2, squared_distances(X, centres[-1][None, :])[:, 0])
-        return np.array(centres)
+            cs.append(X[rng.choice(len(X), p=p)])
+            d2 = np.minimum(d2, squaredDistances(X, cs[-1][None, :])[:, 0])
+        return np.array(cs)
 
     def _run(self, X, rng):
         C = self._init_centres(X, rng)
         prev = np.inf
         for it in range(1, self.max_iter + 1):
-            D = squared_distances(X, C)
+            D = squaredDistances(X, C)
             labels = D.argmin(axis=1)
             inertia = D[np.arange(len(X)), labels].sum()
             for j in range(self.k):
@@ -65,7 +65,7 @@ class KMeans:
             if prev - inertia <= self.tol * max(1.0, prev):
                 break
             prev = inertia
-        D = squared_distances(X, C)
+        D = squaredDistances(X, C)
         labels = D.argmin(axis=1)
         return C, labels, float(D[np.arange(len(X)), labels].sum()), it
 
@@ -81,7 +81,7 @@ class KMeans:
         return self
 
     def predict(self, X: np.ndarray) -> np.ndarray:
-        return squared_distances(np.asarray(X, dtype=np.float64), self.centres_).argmin(axis=1)
+        return squaredDistances(np.asarray(X, dtype=np.float64), self.centres_).argmin(axis=1)
 
 
 def silhouette_score(X: np.ndarray, labels: np.ndarray, chunk: int = 1000) -> float:
@@ -94,7 +94,7 @@ def silhouette_score(X: np.ndarray, labels: np.ndarray, chunk: int = 1000) -> fl
     counts = np.array([(labels == k).sum() for k in ks])
     s = np.empty(len(X))
     for start in range(0, len(X), chunk):
-        D = np.sqrt(squared_distances(X[start:start + chunk], X))
+        D = np.sqrt(squaredDistances(X[start:start + chunk], X))
         sums = np.stack([D[:, labels == k].sum(axis=1) for k in ks], axis=1)
         own = np.searchsorted(ks, labels[start:start + chunk])
         rows = np.arange(len(own))
