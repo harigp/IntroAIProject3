@@ -13,7 +13,7 @@ recording reproduces Project 2 exactly).
 ## Setup
 
 ```
-pip install -r requirements_project3.txt
+pip install -r requirements.txt
 python -m unittest discover -s tests        # Project 2 + Project 3 tests
 ```
 

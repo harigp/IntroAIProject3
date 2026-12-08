@@ -2,3 +2,5 @@ __pycache__/
 *.pyc
 # Generated data (reproducible from the configs; large)
 data_project3/
+# Word lock files (exist only while a document is open)
+~$*
