@@ -1,7 +1,7 @@
 # Project 2: Where is it? (CS 01:198:440, Fall 2026)
 
-A LocatorBot searches a ship for a stationary LostBot using one of two detectors.
-It tries to minimise **cost = moves + ½ · detector uses**.
+A LocatorBot searches a ship for a stationary LostBot by using one of two detectors.
+It tries to minimise **cost = moves + 1/2 · detector uses**.
 
 ## Setup
 

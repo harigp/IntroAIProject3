@@ -1,7 +1,7 @@
 # Project 3: Machine Learning and Analysis of LocatorBot Episodes
 
 Project 3 analyses complete search episodes of the Project 2 LocatorBot
-(probabilistic Type B detector). It compares the professor's `BaselineB` with
+(probabilistic Type B detector). It compares Professor Cowan's `BaselineB` with
 our `ImprovedB` and learns to predict the remaining number of moves.
 
 `where_is_it/`, `tests/test_*.py` (other than `test_p3_*`) and `main.py` are an
